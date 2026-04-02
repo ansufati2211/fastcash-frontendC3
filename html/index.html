@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="shortcut icon" href="../img/img/logorojasya2.png" type="image/png">
-    <title>Sistema de Caja - Rojas Ya</title>
+    <link rel="shortcut icon" href="../img/img/LogoMas1.png" type="image/png">
+    <title>Sistema de Caja - Rojas Más</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&display=swap" rel="stylesheet">
@@ -14,6 +14,7 @@
     <script src="https://cdn.jsdelivr.net/npm/xlsx-js-style@1.2.0/dist/xlsx.bundle.min.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/xlsx-js-style@1.2.0/dist/xlsx.bundle.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
     
 
     <link rel="stylesheet" href="../css/styles/base.css">
@@ -23,14 +24,14 @@
     <link rel="stylesheet" href="../css/styles/admin-reportes.css">
     <link rel="stylesheet" href="../css/styles/media-queries.css">
 
-    <!-- <link rel="stylesheet" href="/css/styles.css"> -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
 <body>
 
     <nav class="sidebar" id="sidebar">
         <div class="sidebar-header">
             <div class="logo-contenedor">
-                <img src="../img/img/logorojasya.png" class="logo-sistema" alt="Rojas Ya">
+                <img src="../img/img/LogoMas2.png" class="logo-sistema" alt="Rojas Más">
             </div>
             
             <div class="perfil-caja">
@@ -137,10 +138,10 @@
                 </div>
                 
                 <button class="btn-abrir-caja" id="btnAbrirCaja" style="display: none;">
-                    📥 Abrir Caja
+                    <span class="icono-btn"><i class="fa-solid fa-box-open"></i></span> Abrir Caja
                 </button>
                 <button class="btn-cerrar-sesion" id="btnCerrarSesion">
-                    <span class="icono-btn">🚪</span> Salir
+                    <span class="icono-btn"><i class="fa-solid fa-arrow-right-from-bracket"></i></span> Cerrar Sesión
                 </button>
             </div>
         </header>
@@ -542,10 +543,10 @@
 
                 <div id="ticketImpresion" class="ticket-paper">
                     <div class="ticket-header">
-                        <img src="../img/img/logorojasya2.png" class="logo-ticket" alt="Logo Rojas Ya">
-                        <h3>ROJAS YA S.A.C</h3>
-                        <p>RUC: 20611647299</p>
-                        <p>A.V ZARUMILLA S/N (FABRICA EX-SINALCO)</p>
+                        <img src="../img/img/LogoMas1.png" class="logo-ticket" alt="Logo Rojas Ya">
+                        <h3>ROJAS MÁS</h3>
+                        <p>RUC: 20495031307</p>
+                        <p>Jirón Arica 125/Jirón Arica 129</p>
                         <div class="separator-dashed"></div>
                         <h4>CIERRE DE TURNO</h4>
                         <div class="ticket-meta">

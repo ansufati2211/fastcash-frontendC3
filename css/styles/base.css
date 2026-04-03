@@ -137,7 +137,7 @@ body[data-theme="dark"] .selector-tipo .segmento:hover {
 }
 /* El botón seleccionado no debe ser blanco */
 body[data-theme="dark"] .selector-tipo .segmento.seleccionado {
-    background-color: rgba(59, 130, 246, 0.2) !important; /* Azul translúcido */
+    background-color: rgba(59, 130, 246, 0.2) !important; 
     color: #ffffff !important;
     border: 2px solid var(--color-primario) !important;
 }
@@ -152,6 +152,15 @@ body[data-theme="dark"] .cerrar-modal:hover,
 body[data-theme="dark"] .btn-cancelar:hover {
     background-color: #4b5563;
 }
+
+body[data-theme="dark"] .turno-actual {
+    color: white;
+}
+
+body[data-theme="dark"] .btn-hamburguesa {
+    background: #1f2937; border: 1px solid #e5e7eb; cursor: pointer; 
+}
+
 
 
 /* 2. TEMA PINK (Para las chicas de caja) */
@@ -185,7 +194,7 @@ body[data-theme="red"] {
     transition: all 0.3s ease;
 }
 .btn-tema:hover { background: #e5e7eb; transform: scale(1.05); }
-body[data-theme="dark"] .btn-tema { background: #374151; border-color: #4b5563; }
+body[data-theme="dark"] .btn-tema { background: #1f2937; border: 1px solid #e5e7eb; cursor: pointer }
 
 .menu-temas {
     position: absolute;
@@ -198,7 +207,10 @@ body[data-theme="dark"] .btn-tema { background: #374151; border-color: #4b5563; 
     animation: fadeInBackground 0.2s ease forwards;
 }
 .menu-temas.mostrar { display: flex; }
-body[data-theme="dark"] .menu-temas { background: #1f2937; }
+
+body[data-theme="dark"] .menu-temas { 
+    background: #1f2937; border: 1px solid #e5e7eb; cursor: pointer 
+}
 
 .opcion-tema {
     background: transparent; border: none; padding: 10px; border-radius: 8px;
